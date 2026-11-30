@@ -4,7 +4,7 @@
 
 Connect Home Assistant to a [ConnectMQ](https://connectmq.com) managed MQTT broker in a minute, and keep an eye on your broker from Home Assistant.
 
-ConnectMQ is a managed MQTT broker (MQTT 3.1.1 and 5.0, TLS with a publicly trusted certificate). The free Serverless plan supports up to 25 concurrent connections, QoS up to 1 and 256 KB messages, with no credit card needed. Create a broker at [app.connectmq.com](https://app.connectmq.com).
+ConnectMQ is a managed MQTT broker (MQTT 3.1.1 and 5.0, TLS with a publicly trusted certificate). The Free plan includes 5 concurrent connections, a one-time 10,000 session minutes and 256 KB messages, with no credit card needed. For an always-on Home Assistant setup, the Basic plan adds 100 connections and 1,000,000 session minutes a month ([pricing](https://connectmq.com/pricing/)). Create a broker at [app.connectmq.com](https://app.connectmq.com).
 
 ## What it does
 
